@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout Code') {
             steps {
-                git 'https://github.com/yourusername/helm-jenkins-pipeline.git'
+                git 'https://github.com/yaswanth-1999/helm-pipeline.git'
             }
         }
 
